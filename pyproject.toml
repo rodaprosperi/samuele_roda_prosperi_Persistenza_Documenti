@@ -12,7 +12,8 @@ dependencies = [
     "ollama (>=0.6.5,<0.7.0)",
     "openai (>=3.65.0,<4.0.0)",
     "opentelemetry-sdk (<1.39)",
-    "grpcio (==1.86.0)"
+    "grpcio (==1.86.0)",
+    "python-dotenv (>=1.2.4,<2.0.0)"
 ]
 
 
